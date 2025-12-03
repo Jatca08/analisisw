@@ -1,0 +1,14 @@
+C:\Users\Jatniel17\Desktop\interfaz\interfaz\interfaz\bin\Debug\interfaz.exe.config
+C:\Users\Jatniel17\Desktop\interfaz\interfaz\interfaz\bin\Debug\interfaz.exe
+C:\Users\Jatniel17\Desktop\interfaz\interfaz\interfaz\bin\Debug\interfaz.pdb
+C:\Users\Jatniel17\Desktop\interfaz\interfaz\interfaz\obj\Debug\interfaz.csproj.AssemblyReference.cache
+C:\Users\Jatniel17\Desktop\interfaz\interfaz\interfaz\obj\Debug\interfaz.InicioSesion.resources
+C:\Users\Jatniel17\Desktop\interfaz\interfaz\interfaz\obj\Debug\interfaz.OlvidoContrasenia.resources
+C:\Users\Jatniel17\Desktop\interfaz\interfaz\interfaz\obj\Debug\interfaz.Properties.Resources.resources
+C:\Users\Jatniel17\Desktop\interfaz\interfaz\interfaz\obj\Debug\interfaz.csproj.GenerateResource.cache
+C:\Users\Jatniel17\Desktop\interfaz\interfaz\interfaz\obj\Debug\interfaz.csproj.CoreCompileInputs.cache
+C:\Users\Jatniel17\Desktop\interfaz\interfaz\interfaz\obj\Debug\interfaz.exe
+C:\Users\Jatniel17\Desktop\interfaz\interfaz\interfaz\obj\Debug\interfaz.pdb
+C:\Users\Jatniel17\Desktop\interfaz\interfaz\interfaz\obj\Debug\interfaz.exe.config
+C:\Users\Jatniel17\Desktop\interfaz\interfaz\interfaz\obj\Debug\interfaz.Form1.resources
+C:\Users\Jatniel17\Desktop\interfaz\interfaz\interfaz\obj\Debug\interfaz.Registro.resources
